@@ -62,3 +62,4 @@ The four results in the README are in **bold**. **Record** is the study's identi
 - **Sealed runs.** Sealed and holdout runs added trials only from study 17 on, one per sealed verdict. Study 14's three holdout settings are the one earlier exception.
 - **Lead-lag screens (30, 30B, 30C).** Their screening maps were not counted. No cell was positive after costs, so no candidate came out.
 - **Study 27.** Its three variants were counted together, 892 to 901, on validation data. 27B's sealed verdict came after study 28.
+- **Lead-lag, ETF twins and share classes (30G).** The pairs are picked again each year, at most 20 a year. In the validation and sealed periods every pair was an ETF pair: 60 pairs and 970,518 trades in the sealed period. The 6 share-class pairs were in the exploration years 2015–2018 only.

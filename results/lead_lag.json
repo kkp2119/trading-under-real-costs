@@ -1,6 +1,50 @@
 {
   "what": "Lead-lag: when the leader of a pair moves 3 SD relative to the follower over 15 s, buy or sell the follower at market 1 s later, $10,000 a trade; exit at a target, a stop, 120 s or 15:55. Values are $ per trade (event)",
   "etf_twins_and_share_classes": {
+    "pairs": {
+      "picked": "again each year from the year before's data, at most 20 a year; a pair is counted once whichever leg leads",
+      "pairs_by_year": {
+        "2015": {
+          "etf": 10,
+          "share_class": 2
+        },
+        "2016": {
+          "etf": 19,
+          "share_class": 1
+        },
+        "2017": {
+          "etf": 18,
+          "share_class": 2
+        },
+        "2018": {
+          "etf": 12,
+          "share_class": 3
+        },
+        "2019_to_2026_each_year": {
+          "etf": 20,
+          "share_class": 0
+        }
+      },
+      "different_pairs": {
+        "exploration_2015_2018": {
+          "etf": 33,
+          "share_class": 6
+        },
+        "validation_2019_2020": {
+          "etf": 31,
+          "share_class": 0
+        },
+        "sealed_2021_2026": {
+          "etf": 60,
+          "share_class": 0
+        }
+      },
+      "sealed_trades_by_type": {
+        "etf": 970518,
+        "share_class": 0
+      },
+      "note": "the validation and sealed periods hold ETF pairs only; the 6 share-class pairs are in the exploration years 2015-2018 only"
+    },
     "sealed_window": [
       "20210104",
       "20261110"
@@ -128,7 +172,38 @@
     ]
   },
   "large_caps_and_sector_etfs": {
-    "pairs": "sector SPDR -> large cap (40), SPY -> large cap (40), SPY -> sector SPDR (9)",
+    "pairs": {
+      "plan": {
+        "large_caps": 40,
+        "sector_etf_to_large_cap": 40,
+        "spy_to_large_cap": 40,
+        "spy_to_sector_etf": 9,
+        "total": 89
+      },
+      "sealed_period": {
+        "large_caps": 38,
+        "sector_etf_to_large_cap": 34,
+        "spy_to_large_cap": 38,
+        "spy_to_sector_etf": 9,
+        "total": 81,
+        "pair_days": {
+          "sector_etf_to_large_cap": 50014,
+          "spy_to_large_cap": 55898,
+          "spy_to_sector_etf": 13239
+        },
+        "trades": {
+          "sector_etf_to_large_cap": 1932218,
+          "spy_to_large_cap": 2074484,
+          "spy_to_sector_etf": 408818
+        }
+      },
+      "delisted_and_not_replaced": {
+        "DOW": "2017-08-31",
+        "MON": "2018-06-06"
+      },
+      "rule": "a stock whose sector becomes communication services or real estate (no sector ETF in the study) leaves the sector-ETF family from the next year and stays in the SPY family; four stocks did, so that family has 34 pairs from 2019 on",
+      "note": "each sealed pair has 1,471 pair-days: 34 x 1,471 = 50,014, 38 x 1,471 = 55,898, 9 x 1,471 = 13,239; the yearly sector table is kept outside the repositories"
+    },
     "sealed_window": [
       "20210104",
       "20261116"
@@ -297,6 +372,26 @@
     {
       "file": "synthesis/presentation_data/study30g_daily.csv",
       "research_repo_commit": "c9a53fd"
+    },
+    {
+      "file": "research30g/results/val30g_summary.json",
+      "research_repo_commit": "7d02472"
+    },
+    {
+      "file": "research24/universe24_<year>.tsv",
+      "research_repo_commit": "75bab02"
+    },
+    {
+      "file": "research31/universe31_<year>.tsv and universe31_selected.tsv",
+      "research_repo_commit": "2e9c178"
+    },
+    {
+      "file": "research31/SPEC31.md",
+      "research_repo_commit": "e79c391"
+    },
+    {
+      "file": "research31/DEVIATIONS31.md",
+      "research_repo_commit": "36d6fd5"
     }
   ],
   "daily_file_note": "lead_lag_etf_twins_daily.csv is the sealed rows of synthesis/presentation_data/study30g_daily.csv (research repository commit c9a53fd); its totals equal sealed30g_summary.json: events, mean before and after costs. It has 1,470 rows, one for each sealed trading day with data: the window 2021-01-04 to 2026-11-10 holds 1,471 trading days, and 2026-02-24 has no quote table in TAQ, so no bars and no row. Every row has events"

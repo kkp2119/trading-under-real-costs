@@ -63,6 +63,11 @@ Two separate sealed tests confirmed the effect before costs:
 | ETF twins and share classes | 970,518 | **+0.98** [+0.95, +1.01] | +5.61 (top 2.2%) | **−4.00** (top −16.68) |
 | Large caps after their sector ETF or SPY | 4,415,520 | **+0.38** [+0.36, +0.40] | +1.38 (top 12.7%) | **−4.69** (top −7.90) |
 
+- **ETF twins and share classes.** The pairs are picked again each year, at most 20 a year. In the validation and sealed periods every pair was an ETF pair: 60 pairs made the 970,518 sealed trades. The 6 share-class pairs were in the exploration years 2015–2018 only.
+- **Large caps.** The plan had 40 large caps and 89 pairs: sector ETF → stock (40), SPY → stock (40) and SPY → sector ETF (9). The sealed period had 38 large caps and 81 pairs (34 + 38 + 9), which made the 4,415,520 trades.
+  - Dow Chemical (DOW) was delisted on 2017-08-31 and Monsanto (MON) on 2018-06-06. Neither was replaced.
+  - Four stocks left the sector-ETF family when their sector became communication services or real estate, which have no sector ETF in the study. The plan's rule required this, and they stayed in the SPY family.
+
 ![Lead-lag cumulative P&L, ETF twins](figures/lead_lag_cumulative.png)
 
 - **The forecast works, but its best trades are the most expensive.**

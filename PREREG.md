@@ -12,13 +12,14 @@ This page records the rules and predictions that were fixed before the results w
 | $ per $10,000 trade [95% CI] | Test 1: ETF twins and share classes (study 30G) | Test 2: large caps after their sector ETF or SPY (study 31) |
 |---|---|---|
 | Periods | Exploration 2015–2018 · validation 2019–2020 · sealed 2021-01-04 to 2026-11-10 | Exploration 2015–2018 · validation 2019–2020 · sealed 2021-01-04 to 2026-11-16 |
+| Pairs | Picked again each year, at most 20 a year. In the validation and sealed periods every pair was an ETF pair: 60 pairs and 970,518 trades in the sealed period. The 6 share-class pairs were in exploration 2015–2018 only. | **Plan:** 40 large caps; pairs 40 / 40 / 9 (sector ETF → stock, SPY → stock, SPY → sector ETF). **Sealed period:** 38 large caps; pairs 34 + 38 + 9 = 81; 4,415,520 trades. Dow Chemical (DOW) was delisted on 2017-08-31 and Monsanto (MON) on 2018-06-06. Four stocks left the sector-ETF family under the plan's rule, when their sector became communication services or real estate. |
 | Run once on | Validation and sealed test: 2026-11-18 | Exploration 2026-11-18 · validation 2026-11-19 · sealed test 2026-11-21 |
 | H1, sealed | **Confirmed**: +0.978 [+0.954, +1.006] | **Confirmed**: +0.378 [+0.356, +0.402] |
 | H2, sealed | **Confirmed**: +4.633 [+4.269, +5.006] | **Confirmed**: +1.002 [+0.867, +1.156] |
 | H3 | Not in this plan | **Not judged**: exploration produced no candidate |
 | Same trades after costs | −3.999 | −4.688 |
 
-Summary added on 2026-11-25. The record below is unchanged. The original plans (SPEC30G.md, SPEC31.md and their prediction files) are in Korean, in the private research repository; their sha256 are in the tables below.
+Summary added on 2026-11-25; its Pairs row was added on 2026-12-02. The record below is unchanged. The original plans (SPEC30G.md, SPEC31.md and their prediction files) are in Korean, in the private research repository; their sha256 are in the tables below.
 
 Both tests ask one question first: **after a leader moves, does the follower follow, on data never seen, before costs?** Neither test claims a profit.
 
